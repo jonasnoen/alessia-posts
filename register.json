@@ -1211,7 +1211,13 @@
       "caption": "Same terrace, two lights ☀️🌅 Noon or sunset, which one is more me?\n\n#italiangirl #amalficoast #italiansummer #whitedress #aicreator",
       "tiktokTitle": "Noon or sunset: which one is more me? ☀️🌅",
       "costUsd": 0,
-      "status": "sending"
+      "status": "scheduled",
+      "metricoolIds": {
+        "instagram": 445634387,
+        "tiktok": 445634408
+      },
+      "scheduledFor": "2026-11-28T19:30:00+01:00",
+      "mediaCommit": "4418c0856a58f022c7fb744b492c26736bf1805f"
     }
   ],
   "stock": [
@@ -1375,9 +1381,10 @@
       "scene": "Balustrade am Meer im Abendlicht, weißes Trägerkleid, Blick in die Kamera",
       "sceneTag": "terrasse-meer",
       "arm": "gesicht",
-      "status": "stock",
+      "status": "used",
       "source": "vom Nutzer freigegeben (verwendbar/fotos/alt-7-10__ref_alessia_10_figur_kleid_oberkoerper.jpg), am 06.11. geprüft",
-      "costUsd": 0
+      "costUsd": 0,
+      "usedIn": "P019"
     },
     {
       "id": "S015",
@@ -1466,10 +1473,11 @@
       "scene": "Sonnige Steinterrasse über der Amalfi-Küste, weißes Satin-Trägertop mit V-Ausschnitt, Bikinistreifen, frontal",
       "sceneTag": "terrasse-meer",
       "arm": "koerper",
-      "status": "stock",
+      "status": "used",
       "source": "Test Master-Flow 12.11. (Generation 7LqLpOjlwzVD3DSlegfp), geprüft",
       "costUsd": 1.42,
-      "costNote": "2 Testbilder à 0,71 $ (5 Referenzen); zweites verworfen (Stoff)"
+      "costNote": "2 Testbilder à 0,71 $ (5 Referenzen); zweites verworfen (Stoff)",
+      "usedIn": "P019"
     },
     {
       "id": "S023",
