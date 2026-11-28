@@ -1130,7 +1130,31 @@
         "instagram": 443419761,
         "tiktok": 443419796
       },
-      "mediaCommit": "a53cb7a615f8343dc275e532908a58040ca75c6b"
+      "mediaCommit": "a53cb7a615f8343dc275e532908a58040ca75c6b",
+      "stats": {
+        "h48": {
+          "asOf": "2026-11-28T18:20:00+01:00",
+          "tiktok": {
+            "views": 241,
+            "likes": 62,
+            "comments": 3,
+            "shares": 0,
+            "reach": null,
+            "watchTime": null
+          },
+          "instagram": {
+            "views": 0,
+            "reach": 0,
+            "likes": 0,
+            "saves": 0,
+            "shares": 0,
+            "comments": 0,
+            "follows": 0,
+            "note": "Metricool liefert für Foto-Posts weiterhin überall 0"
+          },
+          "note": "ca. 47 h. Profilbesuche/neue Follower nicht pro Post verfügbar."
+        }
+      }
     },
     {
       "id": "P018",
@@ -1164,6 +1188,30 @@
       },
       "scheduledFor": "2026-11-27T19:30:00+01:00",
       "mediaCommit": "fca050018eb70fcb1d3950ebfbe0c741bc604665"
+    },
+    {
+      "id": "P019",
+      "date": "2026-11-28",
+      "planFor": "2026-11-28",
+      "type": "carousel",
+      "arm": "vorrat",
+      "format": "Outfit-/Licht-Frage („which one is more me?“), 2 Vorrat-Bilder derselben Szene",
+      "scene": "Steinterrasse über dem Meer (Amalfi): 1) mittags, weißes Satin-Trägertop mit V-Ausschnitt, Close-up (S022) · 2) Sonnenuntergang an der Balustrade, weißes Leinen-Trägerkleid (S014)",
+      "sceneTag": "terrasse-meer",
+      "stockIds": [
+        "S022",
+        "S014"
+      ],
+      "files": [
+        "posts/P019/1.jpg",
+        "posts/P019/2.jpg"
+      ],
+      "tiktok": "posts/P019/tiktok.mp4",
+      "music": "assets/music/songs/titi-me-pregunto-bad-bunny.m4a",
+      "caption": "Same terrace, two lights ☀️🌅 Noon or sunset, which one is more me?\n\n#italiangirl #amalficoast #italiansummer #whitedress #aicreator",
+      "tiktokTitle": "Noon or sunset: which one is more me? ☀️🌅",
+      "costUsd": 0,
+      "status": "sending"
     }
   ],
   "stock": [
@@ -1267,9 +1315,10 @@
       "scene": "Spiegel-Selfie im Hotelzimmer, weißes Bandeau, Jeans, Bikinistreifen",
       "sceneTag": "hotel-spiegel",
       "arm": "koerper",
-      "status": "stock",
+      "status": "rejected",
       "source": "vom Nutzer freigegeben (verwendbar/fotos/P02 Tan Lines.png), am 06.11. geprüft",
-      "costUsd": 0
+      "costUsd": 0,
+      "note": "28.11.: bei Vergrößerung zeichnet sich unter dem weißen Bandeau leicht eine Kontur ab (Inhaltsgrenze) – nicht posten."
     },
     {
       "id": "S010",
