@@ -1270,7 +1270,12 @@
         "videoNode": "obhawVkqOWoHh1rTMHts",
         "videoGeneration": "fEPC1wqmUU49LU945Lo0"
       },
-      "status": "sending"
+      "status": "scheduled",
+      "metricoolIds": {
+        "instagram+tiktok": 446625076
+      },
+      "scheduledFor": "2026-11-29T19:30:00+01:00",
+      "mediaCommit": "5fc62bafcbc9bf1553cd92dfbe4ef1715b0f1e9c"
     }
   ],
   "stock": [
