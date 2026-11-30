@@ -20,3 +20,9 @@ Nicht übernehmen: String-Bikini/Hüft-Fokus, Bilder ohne Gesicht, Marken (z. B.
 - **Muster (2 Belege): Gehen durch sonnige Steingasse/Arkade, Blick zurück über die Schulter in die Kamera** – @vf.akbarova (233K, 110×, „Spanish vibe only ✨“) und @missislamyla (85K, 26×, Steinbogen, Blick zurück). Idee: Alessia läuft durch einen Steinbogen in Amalfi/Positano von der Kamera weg und schaut zurück (Kling), Hook „Italian vibe only ✨“. Arm `lifestyle`.
 - **Muster (2 Belege): „Send this to someone who loves Italy“-Montage, schnelle Schnitte auf den Beat, Euro-Summer** – @lucasketti (233K, 107×) und @keanuwohl (1M, 230×). Idee: Karussell-/Vorrat-Bilder als schnelle 1-s-Montage mit Song, Caption „Send this to someone who loves Italy 🇮🇹“ (0 $, aus Vorrat).
 - Einzelbeleg (noch kein Muster): Posen/Tanzen auf Yacht mit Beat-Drop-Jump-Cut (@ohhmythais, 19×).
+
+## vidIQ-Check 30.11.2026 (letzte 7 Tage, IG + TikTok)
+- **Muster bestätigt (jetzt 3 Belege): Gehen auf die Kamera zu / durch eine schöne Straße, Haare richten, Blickkontakt** – @elvira.voss (386K, 4,6×, „Just a walk …“), dazu @vf.akbarova und @missislamyla (16.11.). Umgesetzt in P021 (Steintreppe, Kling aus S020).
+- **Muster bestätigt: „Send this to someone who loves Italy“-Montage** – @lucasketti erneut (95,6K, 8,7×, 27.11., Hook „This 🇮🇹 song is such a vibe“). Nächste Montage aus Vorrat mit Hook „This song is such a vibe 🇮🇹“ (0 $).
+- **Muster (2 Belege): Spiegel-Selfie-Video, Outfit zeigen, direkter Blick, Musik ab Sekunde 0, Text-Hook** – @vanille.blb (166K, 9,5×, „Enjoying being elegant …“) und @federicapiccinni (104K, 4,5×, Gym-Outfit, „slick back“). Idee: A5 Spiegel-Selfie im Villa-Flur als Kling aus Vorrat (S008), Hook „Elegant or too much? 🤍“. Arm `lifestyle`/`koerper`.
+- Einzelbeleg: langsamer Kameraschwenk von unten nach oben (Reveal, @casey.shyyy 27×) – nicht übernehmen (Füße/Körper-Fokus, Filterrisiko).
