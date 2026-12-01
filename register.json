@@ -1395,7 +1395,13 @@
       "caption": "Dinner with a view, wine already poured 🍷 Would you sit across from me or next to me?\n\n#italiangirl #amalficoast #dinnerwithaview #dolcevita #aicreator",
       "tiktokTitle": "Across from me or next to me? 🍷",
       "costUsd": 0,
-      "status": "sending"
+      "status": "scheduled",
+      "scheduledFor": "2026-12-01T19:30:00+01:00",
+      "metricoolIds": {
+        "instagram": 449770908,
+        "tiktok": 449770936
+      },
+      "mediaCommit": "4573107bae2cd7e051265f976c185abbaad98edc"
     }
   ],
   "stock": [
