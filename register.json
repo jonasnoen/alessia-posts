@@ -1044,6 +1044,28 @@
             "note": "Metricool liefert für Foto-Posts weiterhin überall 0 (vermutlich nicht synchronisiert)"
           },
           "note": "nach ca. 47 h abgerufen. Profilbesuche/neue Follower nicht pro Post verfügbar."
+        },
+        "d7": {
+          "asOf": "2026-12-01T18:20:00+01:00",
+          "tiktok": {
+            "views": 628,
+            "likes": 74,
+            "comments": 4,
+            "shares": 1,
+            "reach": null,
+            "watchTime": null
+          },
+          "instagram": {
+            "views": 0,
+            "reach": 0,
+            "likes": 0,
+            "saves": 0,
+            "shares": 0,
+            "comments": 0,
+            "follows": 0,
+            "note": "Metricool liefert für Foto-Posts weiterhin überall 0"
+          },
+          "note": "7 Tage."
         }
       }
     },
@@ -1298,7 +1320,32 @@
         "instagram+tiktok": 446625076
       },
       "scheduledFor": "2026-11-29T19:30:00+01:00",
-      "mediaCommit": "5fc62bafcbc9bf1553cd92dfbe4ef1715b0f1e9c"
+      "mediaCommit": "5fc62bafcbc9bf1553cd92dfbe4ef1715b0f1e9c",
+      "stats": {
+        "h48": {
+          "asOf": "2026-12-01T18:20:00+01:00",
+          "tiktok": {
+            "views": 737,
+            "likes": 64,
+            "comments": 2,
+            "shares": 0,
+            "reach": null,
+            "watchTime": null
+          },
+          "instagram": {
+            "views": 0,
+            "reach": 0,
+            "likes": 0,
+            "saves": 0,
+            "shares": 0,
+            "comments": 0,
+            "avgWatchTimeS": 5.481,
+            "skipRatePct": null,
+            "follows": null
+          },
+          "note": "ca. 47 h. IG meldet 0 Aufrufe bei Ø 5,48 s Wiedergabe (vermutlich noch nicht synchronisiert). TikTok 8,7 % Likes/Aufrufe."
+        }
+      }
     },
     {
       "id": "P021",
@@ -1332,6 +1379,23 @@
       },
       "scheduledFor": "2026-11-30T19:30:00+01:00",
       "mediaCommit": "058da6dce11935f55c2257b5dbbf2cdd8406051a"
+    },
+    {
+      "id": "P022",
+      "date": "2026-12-01",
+      "type": "photo",
+      "arm": "vorrat",
+      "format": "Vorrat-Foto, Close-up beim Dinner (A2), direkte Frage",
+      "scene": "Close-up beim Dinner auf Restaurantterrasse über dem Meer (Amalfi), schwarzes Neckholder-Top mit tiefem V, Haare zurück, Goldcreolen, Goldarmreifen, Kinn auf der Hand, Weißwein (Vorrat S029)",
+      "sceneTag": "dinner-closeup",
+      "stockId": "S029",
+      "file": "posts/P022/photo.jpg",
+      "tiktokFile": "posts/P022/tiktok.mp4",
+      "music": "assets/music/songs/karol-g-si-antes-te-hubiera-conocido.m4a",
+      "caption": "Dinner with a view, wine already poured 🍷 Would you sit across from me or next to me?\n\n#italiangirl #amalficoast #dinnerwithaview #dolcevita #aicreator",
+      "tiktokTitle": "Across from me or next to me? 🍷",
+      "costUsd": 0,
+      "status": "sending"
     }
   ],
   "stock": [
@@ -1672,7 +1736,8 @@
       "costUsd": 0,
       "note": "Restvariante aus P010 (Kosten dort gezählt), geprüft: Gesicht, Hände, Stoff blickdicht",
       "generation": "9v65ABgN6oMNI54bjbOx",
-      "status": "stock"
+      "status": "used",
+      "usedIn": "P022"
     },
     {
       "id": "S030",
