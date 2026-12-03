@@ -1197,6 +1197,28 @@
             "note": "Metricool liefert für Foto-Posts weiterhin überall 0"
           },
           "note": "ca. 47 h. Profilbesuche/neue Follower nicht pro Post verfügbar."
+        },
+        "d7": {
+          "asOf": "2026-12-03T18:20:00+01:00",
+          "tiktok": {
+            "views": 249,
+            "likes": 62,
+            "comments": 3,
+            "shares": 0,
+            "reach": null,
+            "watchTime": null
+          },
+          "instagram": {
+            "views": 0,
+            "reach": 0,
+            "likes": 0,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "follows": 0,
+            "note": "Metricool liefert für Foto-Posts weiterhin überall 0"
+          },
+          "note": "7 Tage. TikTok Likes/Aufrufe 24,9 %."
         }
       }
     },
@@ -1448,7 +1470,31 @@
         "instagram": 449770908,
         "tiktok": 449770936
       },
-      "mediaCommit": "4573107bae2cd7e051265f976c185abbaad98edc"
+      "mediaCommit": "4573107bae2cd7e051265f976c185abbaad98edc",
+      "stats": {
+        "h48": {
+          "asOf": "2026-12-03T18:20:00+01:00",
+          "tiktok": {
+            "views": 246,
+            "likes": 38,
+            "comments": 1,
+            "shares": 0,
+            "reach": null,
+            "watchTime": null
+          },
+          "instagram": {
+            "views": 0,
+            "reach": 0,
+            "likes": 0,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "follows": 0,
+            "note": "Metricool liefert für Foto-Posts weiterhin überall 0"
+          },
+          "note": "ca. 47 h. TikTok Likes/Aufrufe 15,4 %. Profilbesuche/neue Follower nicht pro Post verfügbar."
+        }
+      }
     },
     {
       "id": "P023",
@@ -1483,6 +1529,24 @@
       },
       "scheduledFor": "2026-12-02T19:30:00+01:00",
       "mediaCommit": "ea53ebd696547ec65d155ad0ee631efaa7e1826d"
+    },
+    {
+      "id": "P024",
+      "date": "2026-12-03",
+      "type": "photo",
+      "arm": "vorrat",
+      "format": "Vorrat-Foto, Rücken mit Bikinistreifen, Blick über die Schulter, direkte Frage",
+      "scene": "Steinbalustrade über dem Meer bei Abendsonne, rückenfreies weißes Kleid, Bikinistreifen am Rücken, Blick über die Schulter in die Kamera (Vorrat S006)",
+      "sceneTag": "terrasse-meer",
+      "stockId": "S006",
+      "file": "posts/P024/photo.jpg",
+      "tiktokFile": "posts/P024/tiktok.mp4",
+      "music": "assets/music/songs/baile-inolvidable-bad-bunny.m4a",
+      "caption": "Tan lines are my favorite souvenir ☀️ Be honest, 1 to 10?\n\n#italiangirl #amalficoast #tanlines #italiansummer #aicreator",
+      "tiktokTitle": "Tan lines are my favorite souvenir ☀️ 1 to 10?",
+      "costUsd": 0,
+      "status": "sending",
+      "stats": null
     }
   ],
   "stock": [
