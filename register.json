@@ -1545,8 +1545,14 @@
       "caption": "Tan lines are my favorite souvenir ☀️ Be honest, 1 to 10?\n\n#italiangirl #amalficoast #tanlines #italiansummer #aicreator",
       "tiktokTitle": "Tan lines are my favorite souvenir ☀️ 1 to 10?",
       "costUsd": 0,
-      "status": "sending",
-      "stats": null
+      "status": "scheduled",
+      "stats": null,
+      "scheduledFor": "2026-12-03T19:30:00+01:00",
+      "metricoolIds": {
+        "instagram": 452913020,
+        "tiktok": 452913067
+      },
+      "mediaCommit": "2d7b431d12bb59f8020a90db401c8d74a9a847fe"
     }
   ],
   "stock": [
@@ -1616,9 +1622,10 @@
       "scene": "Balustrade am Meer, rückenfreies weißes Kleid, Bikinistreifen am Rücken",
       "sceneTag": "terrasse-meer",
       "arm": "koerper",
-      "status": "stock",
+      "status": "used",
       "source": "vom Nutzer freigegeben (verwendbar/fotos/SET5 Rücken Tan Lines.png), am 06.11. geprüft",
-      "costUsd": 0
+      "costUsd": 0,
+      "usedIn": "P024"
     },
     {
       "id": "S007",
